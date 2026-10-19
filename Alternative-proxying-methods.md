@@ -114,7 +114,7 @@ class RehikeMitmproxyRedirecter:
         print("Using Rehike Redirecter.")
     
     def request(self, flow: mitmproxy.http.HTTPFlow):
-        if "www.youtube.com" in flow.request.pretty_host:
+        if "studio.youtube.com" in flow.request.pretty_host:
             flow.request.host = "127.0.0.1"
             flow.request.port = 80
             flow.request.scheme = "http"
