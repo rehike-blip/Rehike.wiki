@@ -122,7 +122,7 @@ class RehikeMitmproxyRedirecter:
 addons = [ RehikeMitmproxyRedirecter() ]
 At least from our testing on Windows, mitmproxy is known to cause issues with some WebSocket traffic, such as uploading images to Discord chats. In order to correct this, the following launch command must be used:
 
-mitmproxy -s <your redirecter script>.py --no-http2 --tcp \!\(www.youtube.com\)
+mitmproxy -s <your redirecter script>.py --no-http2 --tcp \!\(studio.youtube.com\)
 Pages 8
 Find a page or section…
 Home
