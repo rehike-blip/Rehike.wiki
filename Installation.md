@@ -11,13 +11,13 @@ Although Rehike may look intimidating to install, it actually just requires a fe
 In addition to the current development resources, here are some community resources for speakers of other languages or those who would prefer to watch a video tutorial:
 
 Alternative tutorials
-macOS-focused installation instructions by carsuki.
+* macOS-focused installation instructions by carsuki.
 Text tutorials in other languages
-[Japanese/日本語] YouTubeを昔のUIにしよう！ by Aoi_Tomoe
+* [Japanese/日本語] YouTubeを昔のUIにしよう！ by Aoi_Tomoe
 Video tutorials
-[Russian/русский] КАК ВЕРНУТЬ СТАРЫЙ ДИЗАЙН YOUTUBE #2 by Leyti
-[Croatian/Hrvatski] Kako dobiti nazad stari 2013 YouTube layout-ReHike by Foxy
-[Portuguese/Português] Como restaurar o layout antigo do YouTube by lucas8913
+* [Russian/русский] КАК ВЕРНУТЬ СТАРЫЙ ДИЗАЙН YOUTUBE #2 by Leyti
+* [Croatian/Hrvatski] Kako dobiti nazad stari 2013 YouTube layout-ReHike by Foxy
+* [Portuguese/Português] Como restaurar o layout antigo do YouTube by lucas8913
 Prerequisites
 The current prerequisites in order to install Rehike are:
 
@@ -243,8 +243,8 @@ I noticed that this is required for Waterfox. I am not sure if it will override 
 For other legacy browsers
 Legacy browsers had a feature called HTTP Public Key Pinning (HPKP). This is a technology that is no-longer used, and modern browsers usually do not have it because it was ironically very useful for holding hijacked sites hostage. If you ever visited YouTube before in your browser installation, you may have to do some additional work to get YouTube loaded.
 
-Clearing HPKP pins on legacy Chrome.
-Clearing HPKP pins on Firefox.
+* Clearing HPKP pins on legacy Chrome.
+* Clearing HPKP pins on Firefox.
 I get nothing - page completely fails to load
 The most likely cause of YouTube not responding at all, as if the website doesn't exist, is Apache not running. Try starting Apache and trying again.
 
