@@ -119,8 +119,8 @@ The hosts file is the recommended way to proxy Rehike, and alternative methods s
 
 You will need to download these self-signed certificates. These are used to sign the traffic Rehike produces so that your browser recognises it as regular YouTube traffic.
 
-Apache certificates
-Browser certificate
+* Apache certificates
+* Browser certificate
 Apache certificates
 This download contains a zipped folder with three subdirectories. You can extract them anywhere, but it's good to put them with your Apache install. The recommended destinations are:
 
