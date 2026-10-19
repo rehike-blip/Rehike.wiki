@@ -18,7 +18,7 @@ Alternative proxying methods
 Taniko Yamamoto edited this page on Oct 24, 2023 · 1 revision
 Using Rehike on 127.0.0.1 is less than ideal. Video playback won't even work out without a browser extension to disable CORS!
 
-So the fix is to just get it onto www.youtube.com. This will let you play videos normally and do other cool things like log in.
+So the fix is to just get it onto studio.youtube.com. This will let you play videos normally and do other cool things like log in.
 
 Getting Rehike to work is a bit of a challenge, since you basically have to man-in-the-middle attack yourself in order to override the server. Sometimes, it isn't possible to use Rehike via the hosts file method, in which case there are some alternative methods that can be used.
 
@@ -50,11 +50,11 @@ Under the "AutoResponder" tab on the right pane, click the checkboxes that say "
 
 In the Rule Editor, fill out the top and bottom fields with the following, respectively:
 
-REGEX:^https://www.youtube.com/(.*)
+REGEX:^https://studio.youtube.com/(.*)
 http://127.0.0.1/$1
 Make sure to hit save!
 
-After this task is done, you can attempt visiting www.youtube.com. You should see the old YouTube layout appear, but if you don't, common problems are detailed below.
+After this task is done, you can attempt visiting studio.youtube.com. You should see the old YouTube layout appear, but if you don't, common problems are detailed below.
 
 ⚠️ Problem notice!! ⚠️
 If you're seeing the new layout, then your browser's traffic is likely not running through Fiddler at all. Try restarting your browser completely, and if the issue persists, look up details on how to proxy traffic on that browser. This issue can also be indicative of the following issue, especially on Firefox-based browsers.
